@@ -11,7 +11,7 @@ class Solution {
 
         return sb.toString();
     }
-// 5#sdlfjf3#uus
+// 6#sdlfjf3#uus
     public List<String> decode(String str) {
         
         List<String> result = new ArrayList<>();
